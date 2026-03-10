@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+**/venv/
+
+# Build output
+dist/
+build/
+
+# Temporary images from predictions
+temp_image_*
+**/temp_image_*
+*.jpg
+
+# ── AI Model files (too large for GitHub 100MB limit) ────────────────
+*.keras
+*.joblib
+*.onnx
+*.h5
+*.pkl
+
+# ── ISIC Dataset (10,015 images) ─────────────────────────────────────
+**/ISIC*/
+**/ISBI*/
+**/HAM10000*/
+
+# Temporary directories
+backend/temp_saved_model/
+
+# Environment files
+.env
+.env.local
+.env.production
+backend/.env
+
+# Database files
+*.db
+
+# Logs and caches
+**/__pycache__/
+*.pyc
+backend/error_log.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Gemini artifacts
+.gemini/

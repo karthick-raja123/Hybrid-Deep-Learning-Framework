@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-multipart
+pillow
+tensorflow
+pandas
+scikit-learn
+fpdf
+matplotlib
+tf2onnx
+onnxruntime
+scikit-image
+opencv-python
+firebase-admin
+python-dotenv
+sqlalchemy
